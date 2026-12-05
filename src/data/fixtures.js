@@ -139,7 +139,7 @@ export const FIXTURES = [
   {"id":"401879211","ko":"2026-12-05T15:00:00.000Z","home":"LEE","away":"IPS","venue":"Elland Road","city":"Leeds","tv":["Peacock"]},
   {"id":"401879215","ko":"2026-12-05T15:00:00.000Z","home":"AVL","away":"CRY","venue":"Villa Park","city":"Birmingham","tv":["Peacock"]},
   {"id":"401879216","ko":"2026-12-05T15:00:00.000Z","home":"BOU","away":"HUL","venue":"Vitality Stadium","city":"Bournemouth","tv":["USA Net","Universo"]},
-  {"id":"401878747","ko":"2026-12-05T17:30:00.000Z","home":"NFO","away":"BHA","venue":"The City Ground","city":"Nottingham","tv":["Universo","NBC"]},
+  {"id":"401878747","ko":"2026-12-05T17:30:00.000Z","home":"NFO","away":"BHA","venue":"The City Ground","city":"Nottingham","tv":["NBC","Universo"]},
   {"id":"401879214","ko":"2026-12-05T20:00:00.000Z","home":"BRE","away":"MNC","venue":"Gtech Community Stadium","city":"Brentford","tv":["Peacock"]},
   {"id":"401878748","ko":"2026-12-06T14:00:00.000Z","home":"NEW","away":"SUN","venue":"St. James' Park","city":"Newcastle-upon-Tyne","tv":["Peacock"]},
   {"id":"401879212","ko":"2026-12-06T14:00:00.000Z","home":"EVE","away":"FUL","venue":"Hill Dickinson Stadium","city":"Liverpool","tv":["Peacock"]},
